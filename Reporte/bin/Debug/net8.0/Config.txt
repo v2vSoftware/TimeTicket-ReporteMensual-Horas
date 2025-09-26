@@ -1,0 +1,2 @@
+[Configuracion]
+RutaArchuvo=C:\Temp_4\TimeTicket_Report\Novedades.xlsx
